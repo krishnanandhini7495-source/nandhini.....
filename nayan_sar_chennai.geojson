@@ -1,0 +1,136 @@
+{
+  "type": "FeatureCollection",
+  "name": "NAYAN_SAR_chennai",
+  "metadata": {
+    "scenario": "Chennai Adyar River Flash Flood",
+    "meanPositionalError_m": 2.8,
+    "generatedAt": "2026-12-01T05:00:58.713Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "OBJ-CH-101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2242,
+          13.0121
+        ]
+      },
+      "properties": {
+        "Object_ID": "OBJ-CH-101",
+        "Class": "Stranded Persons (14)",
+        "Confidence": 0.94,
+        "BBox": [
+          204,
+          138,
+          96,
+          68
+        ],
+        "Error_m": 2.51,
+        "Severity": "CRITICAL",
+        "Timestamp": "2026-12-01T09:11:04Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OBJ-CH-102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2198,
+          13.0156
+        ]
+      },
+      "properties": {
+        "Object_ID": "OBJ-CH-102",
+        "Class": "Submerged Bus",
+        "Confidence": 0.89,
+        "BBox": [
+          412,
+          224,
+          122,
+          70
+        ],
+        "Error_m": 3.02,
+        "Severity": "HIGH",
+        "Timestamp": "2026-12-01T09:11:19Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OBJ-CH-103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2311,
+          13.0094
+        ]
+      },
+      "properties": {
+        "Object_ID": "OBJ-CH-103",
+        "Class": "Damaged Roof",
+        "Confidence": 0.91,
+        "BBox": [
+          500,
+          108,
+          126,
+          90
+        ],
+        "Error_m": 3.17,
+        "Severity": "HIGH",
+        "Timestamp": "2026-12-01T09:12:05Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OBJ-CH-104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.0142
+        ]
+      },
+      "properties": {
+        "Object_ID": "OBJ-CH-104",
+        "Class": "Stranded Family (5)",
+        "Confidence": 0.92,
+        "BBox": [
+          120,
+          248,
+          72,
+          58
+        ],
+        "Error_m": 2.65,
+        "Severity": "CRITICAL",
+        "Timestamp": "2026-12-01T09:12:32Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OBJ-CH-105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2352,
+          13.0108
+        ]
+      },
+      "properties": {
+        "Object_ID": "OBJ-CH-105",
+        "Class": "Stranded Elderly (3)",
+        "Confidence": 0.95,
+        "BBox": [
+          350,
+          172,
+          64,
+          52
+        ],
+        "Error_m": 2.36,
+        "Severity": "CRITICAL",
+        "Timestamp": "2026-12-01T09:13:12Z"
+      }
+    }
+  ]
+}
